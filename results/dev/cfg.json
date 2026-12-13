@@ -1,0 +1,10 @@
+{
+ "tau_s": 2.0,
+ "min_wait_s": 1.0,
+ "z_star": 1.9754461138256285,
+ "z_abstain": 1.0,
+ "human_wait_s": 31.13809292259643,
+ "sync_p": 0.001,
+ "sync_min": 3,
+ "min_waits": 20
+}

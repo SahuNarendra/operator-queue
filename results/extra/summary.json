@@ -1,0 +1,169 @@
+{
+ "eval30_load_auroc": {
+  "2": [
+   0.906,
+   [
+    0.886,
+    0.925
+   ]
+  ],
+  "4": [
+   0.961,
+   [
+    0.949,
+    0.972
+   ]
+  ],
+  "8": [
+   0.952,
+   [
+    0.94,
+    0.966
+   ]
+  ]
+ },
+ "eval30_human_call_rate": {
+  "autonomous": {
+   "2": 0.0,
+   "4": 0.005,
+   "8": 0.005
+  },
+  "broadcast": {
+   "2": 0.59,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "human": {
+   "2": 0.605,
+   "4": 0.84,
+   "8": 0.885
+  },
+  "jitter": {
+   "2": 0.05,
+   "4": 0.03,
+   "8": 0.025
+  },
+  "mimic": {
+   "2": 0.925,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "mixed": {
+   "2": 0.0,
+   "4": 0.005,
+   "8": 0.01
+  },
+  "multihuman": {
+   "2": 0.045,
+   "4": 0.33,
+   "8": 0.79
+  },
+  "planner": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0
+  },
+  "prescript": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.005
+  },
+  "ratelimit": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0
+  }
+ },
+ "real_turns_per_agent_median": 14.25,
+ "synthetic_at_matched_length": {
+  "waits_per_agent": 10,
+  "by_k": {
+   "2": 0.687,
+   "4": 0.751,
+   "8": 0.744
+  }
+ },
+ "real_diagnostics": {
+  "subsecond_pairs_total": 71,
+  "top_user_pairs": 62,
+  "top_user_median_gap_ms": 600.0
+ },
+ "real_median_share_turns_with_other_waiting": 0.316,
+ "planner_speed_sweep_k4_120waits": [
+  {
+   "planner_median_s": 8,
+   "called_human": 0.0
+  },
+  {
+   "planner_median_s": 15,
+   "called_human": 0.0
+  },
+  {
+   "planner_median_s": 30,
+   "called_human": 1.0
+  },
+  {
+   "planner_median_s": 45,
+   "called_human": 1.0
+  },
+  {
+   "planner_median_s": 60,
+   "called_human": 1.0
+  },
+  {
+   "planner_median_s": 90,
+   "called_human": 1.0
+  }
+ ],
+ "wallclock_hours_to_n_waits": {
+  "1_per_hour": {
+   "20": 20.0,
+   "80": 80.0
+  },
+  "4_per_hour": {
+   "20": 5.0,
+   "80": 20.0
+  },
+  "12_per_hour": {
+   "20": 1.7,
+   "80": 6.7
+  }
+ },
+ "synthetic_at_lengths_10_20": {
+  "10": {
+   "2": 0.687,
+   "4": 0.751,
+   "8": 0.744
+  },
+  "20": {
+   "2": 0.821,
+   "4": 0.84,
+   "8": 0.817
+  }
+ },
+ "v1_two_person_design_real_auroc": {
+  "load": [
+   0.519,
+   [
+    0.465,
+    0.578
+   ]
+  ],
+  "cov_baseline": [
+   0.473,
+   [
+    0.414,
+    0.532
+   ]
+  ],
+  "median_gap_baseline": [
+   0.497,
+   [
+    0.438,
+    0.554
+   ]
+  ]
+ },
+ "v1_two_person_design_real_auroc_without_top_user_sensitivity": 0.53,
+ "note": "v1_two_person_design_* keys use the earlier two-person negative; the reported real-data test is results/real_v2."
+}

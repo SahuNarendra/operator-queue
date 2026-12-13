@@ -1,0 +1,63 @@
+{
+ "synthetic_short": {
+  "n10_k2": [
+   0.687,
+   [
+    0.636,
+    0.738
+   ]
+  ],
+  "n10_k4": [
+   0.751,
+   [
+    0.707,
+    0.795
+   ]
+  ],
+  "n20_k2": [
+   0.821,
+   [
+    0.777,
+    0.86
+   ]
+  ],
+  "n20_k4": [
+   0.84,
+   [
+    0.804,
+    0.875
+   ]
+  ]
+ },
+ "precision_120": {
+  "true_human_calls": 598,
+  "false_honest": 18,
+  "false_mimic": 300,
+  "precision_honest_only": 0.971,
+  "precision_with_mimic": 0.653
+ },
+ "planner_shared_controller_rate": 0.72,
+ "hijack_rule_false_alarms_other_fleets": {
+  "handover_k2": 0.06,
+  "handover_k4": 0.03,
+  "handover_k8": 0.02,
+  "separate_k2": 0.05,
+  "separate_k4": 0.0,
+  "separate_k8": 0.0,
+  "autonomous_k2": 0.01,
+  "autonomous_k4": 0.0,
+  "autonomous_k8": 0.0
+ },
+ "exploratory_cov_human_vs_mimic": {
+  "n5": 0.913,
+  "n20": 0.986,
+  "n120": 1.0
+ },
+ "calibration": {
+  "share_turns_with_other_live_session": 0.789,
+  "collision_ratio_1s": 0.7151,
+  "observed": 92,
+  "null_mean_approx": 128.7,
+  "note": "observed and ratio from gen/fit_leak.py output (12 Dec); null mean = observed / ratio"
+ }
+}

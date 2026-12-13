@@ -1,0 +1,58 @@
+[
+ {
+  "cond": "autonomous",
+  "k": 4,
+  "ari_mean": 0.79,
+  "exact_share": 0.79,
+  "n": 100
+ },
+ {
+  "cond": "autonomous",
+  "k": 8,
+  "ari_mean": 0.26,
+  "exact_share": 0.26,
+  "n": 100
+ },
+ {
+  "cond": "human",
+  "k": 4,
+  "ari_mean": 0.98,
+  "exact_share": 0.98,
+  "n": 100
+ },
+ {
+  "cond": "human",
+  "k": 8,
+  "ari_mean": 0.87,
+  "exact_share": 0.87,
+  "n": 100
+ },
+ {
+  "cond": "mixed",
+  "k": 4,
+  "ari_mean": 0.97,
+  "exact_share": 0.93,
+  "n": 100
+ },
+ {
+  "cond": "mixed",
+  "k": 8,
+  "ari_mean": 0.973,
+  "exact_share": 0.76,
+  "n": 100
+ },
+ {
+  "cond": "multihuman",
+  "k": 4,
+  "ari_mean": 0.707,
+  "exact_share": 0.69,
+  "n": 100
+ },
+ {
+  "cond": "multihuman",
+  "k": 8,
+  "ari_mean": 0.284,
+  "exact_share": 0.26,
+  "n": 100
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "test_users": 29,
+ "subagent_sessions_set_apart": 1018,
+ "collision_1s": {
+  "observed": 71,
+  "null_mean": 52.8,
+  "null_sd": 7.5,
+  "ratio": 1.345
+ },
+ "n_same_person_fleets": 180,
+ "n_two_person_fleets": 180,
+ "auroc_load": [
+  0.557,
+  [
+   0.502,
+   0.617
+  ]
+ ],
+ "auroc_overlap": [
+  0.547,
+  [
+   0.489,
+   0.604
+  ]
+ ],
+ "human_call_rate": {
+  "same_person": 0.094,
+  "two_person": 0.083
+ },
+ "verdicts": {
+  "same_person": {
+   "cannot_attribute": 90,
+   "human_shared": 17,
+   "independent_human_not_excluded": 70,
+   "machine_shared": 3
+  },
+  "two_person": {
+   "cannot_attribute": 81,
+   "human_shared": 15,
+   "independent_human_not_excluded": 83,
+   "machine_shared": 1
+  }
+ },
+ "median_z": {
+  "same_person": 0.0,
+  "two_person": -0.07
+ },
+ "median_k": {
+  "same_person": 2.0,
+  "two_person": 2.0
+ }
+}

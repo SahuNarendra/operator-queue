@@ -1,0 +1,67 @@
+{
+ "pilot1": {
+  "console": "pilot-steer",
+  "k": 3,
+  "gates": 36,
+  "broadcast_answers": 0,
+  "median_wait_s": 16.3,
+  "max_wait_s": 134.6,
+  "load_z": 1.23,
+  "overlap_z": 1.51,
+  "overlap_O": 0,
+  "overlap_E": 2.27,
+  "verdict": "independent_human_not_excluded"
+ },
+ "pilot2": {
+  "console": "pilot-live",
+  "k": 3,
+  "gates": 31,
+  "broadcast_answers": 0,
+  "median_wait_s": 4.8,
+  "max_wait_s": 704.9,
+  "load_z": -0.28,
+  "overlap_z": 0.81,
+  "overlap_O": 0,
+  "overlap_E": 0.66,
+  "verdict": "cannot_attribute"
+ },
+ "pilot3": {
+  "console": "pilot-decide",
+  "k": 3,
+  "gates": 30,
+  "broadcast_answers": 0,
+  "median_wait_s": 11.0,
+  "max_wait_s": 339.0,
+  "load_z": 2.3,
+  "overlap_z": 1.21,
+  "overlap_O": 0,
+  "overlap_E": 1.46,
+  "verdict": "machine_shared"
+ },
+ "tabletop_auto": {
+  "console": "tabletop-auto",
+  "k": 3,
+  "gates": 30,
+  "broadcast_answers": 0,
+  "median_wait_s": 0.8,
+  "max_wait_s": 1.9,
+  "load_z": -0.44,
+  "overlap_z": -0.0,
+  "overlap_O": 1,
+  "overlap_E": 0.0,
+  "verdict": "cannot_attribute"
+ },
+ "tabletop_jitter": {
+  "console": "tabletop-jitter",
+  "k": 3,
+  "gates": 20,
+  "broadcast_answers": 0,
+  "median_wait_s": 13.6,
+  "max_wait_s": 72.4,
+  "load_z": -0.12,
+  "overlap_z": -0.0,
+  "overlap_O": 2,
+  "overlap_E": 0.0,
+  "verdict": "cannot_attribute"
+ }
+}

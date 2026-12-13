@@ -1,0 +1,41 @@
+{
+ "n_fleets": 180,
+ "n_users": 21,
+ "auroc_load": 0.547,
+ "ci_user_cluster": [
+  0.509,
+  0.6
+ ],
+ "human_call_rate": {
+  "same_person": 0.094,
+  "shifted": 0.044
+ },
+ "overlapping_subset": {
+  "n_fleets": 100,
+  "auroc_load": 0.568,
+  "ci_user_cluster": [
+   0.531,
+   0.62
+  ],
+  "human_call_rate": {
+   "same_person": 0.14,
+   "shifted": 0.07
+  }
+ },
+ "auroc_overlap": [
+  0.551,
+  [
+   0.494,
+   0.604
+  ]
+ ],
+ "baselines_auroc": {
+  "cov": 0.5,
+  "median_gap": 0.5
+ },
+ "sensitivity_without_top_subsecond_user": {
+  "auroc_load": 0.549,
+  "n_fleets_dropped": 31
+ },
+ "share_fleets_no_concurrency": 0.317
+}

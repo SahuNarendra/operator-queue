@@ -1,0 +1,14 @@
+{
+ "n_fleets": 180,
+ "n_draws": 20,
+ "auroc_per_draw": {
+  "mean": 0.531,
+  "min": 0.513,
+  "max": 0.569
+ },
+ "auroc_pooled": 0.531,
+ "ci_user_cluster_pooled": [
+  0.495,
+  0.575
+ ]
+}

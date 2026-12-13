@@ -1,0 +1,72 @@
+{
+ "verdict_rates": {
+  "separate_k2": {
+   "independent_human_not_excluded": 0.97,
+   "human_shared": 0.03
+  },
+  "separate_k4": {
+   "independent_human_not_excluded": 0.96,
+   "human_shared": 0.04
+  },
+  "separate_k8": {
+   "independent_human_not_excluded": 0.97,
+   "human_shared": 0.03
+  },
+  "handover_k2": {
+   "human_shared": 0.91,
+   "independent_human_not_excluded": 0.09
+  },
+  "handover_k4": {
+   "human_shared": 1.0
+  },
+  "handover_k8": {
+   "human_shared": 0.99,
+   "independent_human_not_excluded": 0.01
+  },
+  "approval_k2": {
+   "independent_human_not_excluded": 0.9,
+   "machine_shared": 0.1
+  },
+  "approval_k4": {
+   "independent_human_not_excluded": 0.86,
+   "machine_shared": 0.14
+  },
+  "approval_k8": {
+   "independent_human_not_excluded": 0.88,
+   "machine_shared": 0.11,
+   "human_broadcast": 0.01
+  },
+  "hijack_k2": {
+   "human_shared": 0.41,
+   "independent_human_not_excluded": 0.59
+  },
+  "hijack_k4": {
+   "human_shared": 0.94,
+   "independent_human_not_excluded": 0.06
+  },
+  "hijack_k8": {
+   "human_shared": 0.98,
+   "independent_human_not_excluded": 0.02
+  }
+ },
+ "hijack_pairwise": {
+  "k2": {
+   "mean_pair_load_z_before": 3.24,
+   "mean_pair_load_z_after": -4.13,
+   "share_after_below_zstar": 1.0,
+   "share_before_above_zstar": 0.81
+  },
+  "k4": {
+   "mean_pair_load_z_before": 2.2,
+   "mean_pair_load_z_after": -5.11,
+   "share_after_below_zstar": 1.0,
+   "share_before_above_zstar": 0.58
+  },
+  "k8": {
+   "mean_pair_load_z_before": 0.97,
+   "mean_pair_load_z_after": -5.72,
+   "share_after_below_zstar": 1.0,
+   "share_before_above_zstar": 0.02
+  }
+ }
+}

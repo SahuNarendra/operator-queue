@@ -1,0 +1,278 @@
+{
+ "cfg": {
+  "tau_s": 2.0,
+  "min_wait_s": 1.0,
+  "z_star": 1.9754461138256285,
+  "z_abstain": 1.0,
+  "human_wait_s": 31.13809292259643,
+  "sync_p": 0.001,
+  "sync_min": 3,
+  "min_waits": 20
+ },
+ "auroc_steered_vs_independent": {
+  "2": {
+   "queue_z": [
+    0.998,
+    [
+     0.995,
+     1.0
+    ]
+   ],
+   "overlap_only": [
+    0.562,
+    [
+     0.512,
+     0.61
+    ]
+   ],
+   "load_only": [
+    0.998,
+    [
+     0.995,
+     1.0
+    ]
+   ],
+   "cov_baseline": [
+    0.506,
+    [
+     0.454,
+     0.559
+    ]
+   ],
+   "median_gap_baseline": [
+    0.785,
+    [
+     0.744,
+     0.823
+    ]
+   ]
+  },
+  "4": {
+   "queue_z": [
+    1.0,
+    [
+     0.999,
+     1.0
+    ]
+   ],
+   "overlap_only": [
+    0.325,
+    [
+     0.272,
+     0.38
+    ]
+   ],
+   "load_only": [
+    1.0,
+    [
+     0.999,
+     1.0
+    ]
+   ],
+   "cov_baseline": [
+    0.336,
+    [
+     0.285,
+     0.387
+    ]
+   ],
+   "median_gap_baseline": [
+    0.999,
+    [
+     0.998,
+     1.0
+    ]
+   ]
+  },
+  "8": {
+   "queue_z": [
+    0.999,
+    [
+     0.998,
+     1.0
+    ]
+   ],
+   "overlap_only": [
+    0.429,
+    [
+     0.369,
+     0.491
+    ]
+   ],
+   "load_only": [
+    0.999,
+    [
+     0.998,
+     1.0
+    ]
+   ],
+   "cov_baseline": [
+    0.267,
+    [
+     0.221,
+     0.312
+    ]
+   ],
+   "median_gap_baseline": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "verdicts_full": {
+  "autonomous": {
+   "human_broadcast": 2,
+   "human_shared": 0,
+   "independent_human_not_excluded": 284,
+   "machine_shared": 14
+  },
+  "broadcast": {
+   "human_broadcast": 200,
+   "human_shared": 98,
+   "independent_human_not_excluded": 2,
+   "machine_shared": 0
+  },
+  "human": {
+   "human_broadcast": 0,
+   "human_shared": 300,
+   "independent_human_not_excluded": 0,
+   "machine_shared": 0
+  },
+  "jitter": {
+   "human_broadcast": 1,
+   "human_shared": 14,
+   "independent_human_not_excluded": 285,
+   "machine_shared": 0
+  },
+  "mimic": {
+   "human_broadcast": 0,
+   "human_shared": 300,
+   "independent_human_not_excluded": 0,
+   "machine_shared": 0
+  },
+  "mixed": {
+   "human_broadcast": 0,
+   "human_shared": 0,
+   "independent_human_not_excluded": 300,
+   "machine_shared": 0
+  },
+  "multihuman": {
+   "human_broadcast": 0,
+   "human_shared": 191,
+   "independent_human_not_excluded": 109,
+   "machine_shared": 0
+  },
+  "planner": {
+   "human_broadcast": 0,
+   "human_shared": 0,
+   "independent_human_not_excluded": 84,
+   "machine_shared": 216
+  },
+  "prescript": {
+   "human_broadcast": 1,
+   "human_shared": 0,
+   "independent_human_not_excluded": 280,
+   "machine_shared": 19
+  },
+  "ratelimit": {
+   "human_broadcast": 0,
+   "human_shared": 0,
+   "independent_human_not_excluded": 62,
+   "machine_shared": 238
+  }
+ },
+ "human_call_rate": {
+  "autonomous": {
+   "2": 0.01,
+   "4": 0.0,
+   "8": 0.01
+  },
+  "broadcast": {
+   "2": 0.98,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "human": {
+   "2": 1.0,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "jitter": {
+   "2": 0.05,
+   "4": 0.06,
+   "8": 0.04
+  },
+  "mimic": {
+   "2": 1.0,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "mixed": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0
+  },
+  "multihuman": {
+   "2": 0.05,
+   "4": 0.86,
+   "8": 1.0
+  },
+  "planner": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0
+  },
+  "prescript": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.01
+  },
+  "ratelimit": {
+   "2": 0.0,
+   "4": 0.0,
+   "8": 0.0
+  }
+ },
+ "time_to_attribution": {
+  "5": {
+   "precision": 0.952,
+   "recall_steered": 0.233,
+   "refused": 0.739,
+   "mimic_passes_as_human": 0.37
+  },
+  "10": {
+   "precision": 0.966,
+   "recall_steered": 0.43,
+   "refused": 0.508,
+   "mimic_passes_as_human": 0.61
+  },
+  "20": {
+   "precision": 0.971,
+   "recall_steered": 0.615,
+   "refused": 0.256,
+   "mimic_passes_as_human": 0.857
+  },
+  "40": {
+   "precision": 0.977,
+   "recall_steered": 0.782,
+   "refused": 0.113,
+   "mimic_passes_as_human": 0.983
+  },
+  "80": {
+   "precision": 0.972,
+   "recall_steered": 0.938,
+   "refused": 0.006,
+   "mimic_passes_as_human": 1.0
+  },
+  "120": {
+   "precision": 0.971,
+   "recall_steered": 0.997,
+   "refused": 0.0,
+   "mimic_passes_as_human": 1.0
+  }
+ },
+ "acc_at_90_coverage": 0.99
+}
